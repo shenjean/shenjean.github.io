@@ -5,8 +5,7 @@
 
 ![Fall 2026](Pics/LabPics.png) 
 
-> The microbial ecology lab studies host-microbe-environment interactions in marine ecosystems and in humans. 
-We integrate field, laboratory, and ‘omics approaches to understand the interplay between microbes (bacteria, viruses, and fungi), host health, and environmental health. Volunteers, collaborators, and fellowship applications are welcome!
+> Our lab studies host-microbe-environment interactions in marine ecosystems and in humans. We integrate field, laboratory, and ‘omics approaches to understand the interplay between microbes (bacteria, viruses, and fungi), host health, and environmental health. Volunteers, collaborators, and fellowship applications are welcome!
 
 ## Currently funded projects
 
