@@ -10,8 +10,12 @@ We integrate field, laboratory, and ‘omics approaches to understand the interp
 ## Currently funded projects
 ![Summer 2026 Field Work](Pics/ClamProject.png) 
 
-#### Investigating the feasibility of co-restoration of seagrass and native clams in Florida (2026-2027)
+#### 2027-2029: Investigating environmental factors, formation mechanisms, and the transport of sediment-derived sulfide contributing to fish-kill incidents in Biscayne Bay
+Sediment-derived H₂S, generated through microbial sulfate reduction, may function as an unmonitored chemical driver and early-warning indicator of fish-kill risk. This project will quantify sediment-derived H₂S production across Biscayne Bay. Field measurements will be paired with controlled sediment incubations to quantify production potential and redox-dependent thresholds for sulfide release. H₂S, DO, and redox potential will be measured alongside the diversity, abundance, and functional gene expression of sulfate-reducing microorganisms to link microbial activity with chemical fluxes and identify conditions that promote rapid sulfide generation and their expected subsidence. 
+
+#### 2026-2027: Biscayne Bay microbial diversity 
+This pilot project characterizes the baseline microbial diversity of surface water samples collected from north and south Biscayne Bay. Fieldwork is scheduled for spring 2027.
+
+#### 2026-2027: Investigating the feasibility of co-restoration of seagrass and native clams in Florida 
 This project investigates the microbial diversity in Florida's seagrass habitats in association with lucinid bivalve (clam) abundance, beneficial bacteria (symbionts), nutrient composition, and seagrass health. Results will inform the development of a novel, scalable strategy and a best practices guide for seagrass-clam co-restoration.
 
-#### Biscayne Bay microbial diversity (2026-2027)
-This project investigates the microbial diversity in Biscayne Bay.
