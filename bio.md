@@ -42,6 +42,7 @@
 
 #### Teaching
 Fall 2026: MCB4603/MCB5605 | Microbial Ecology 
+
 Spring 2027: MCB6935 | Advanced Topics in Mirobiology
 
 ## Shira Jaye Anteby-Maleh, M.S., Research Assistant
