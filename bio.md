@@ -41,9 +41,8 @@
 - 2019: Postdoctoral Scholar, Biological Sciences Department, Vanderbilt University
 
 #### Teaching
-Fall 2026: MCB4603/MCB5605 | Microbial Ecology 
-
-Spring 2027: MCB6935 | Advanced Topics in Mirobiology
+- Fall 2026: MCB4603/MCB5605 Microbial Ecology 
+- Spring 2027: MCB6935 Advanced Topics in Mirobiology
 
 ## Shira Jaye Anteby-Maleh, M.S., Research Assistant
 
